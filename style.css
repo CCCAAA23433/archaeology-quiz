@@ -1,0 +1,190 @@
+/* 기본 설정 */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Noto Sans KR', sans-serif;
+}
+
+body {
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* 스마트폰 프레임 UI */
+.phone-container {
+    width: 360px;
+    height: 700px;
+    background-color: #ffffff;
+    border-radius: 30px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    border: 8px solid #e0e4e8;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow: hidden;
+}
+
+/* ★ 추가: 시작 화면 스타일 */
+.start-screen {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    animation: fadeIn 0.5s;
+}
+
+.app-title {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #333;
+    line-height: 1.4;
+}
+
+.app-desc {
+    font-size: 1rem;
+    color: #666;
+    margin-bottom: 40px;
+}
+
+.main-btn {
+    padding: 15px 40px;
+    background-color: #333;
+    color: white;
+    border: none;
+    font-size: 1.2rem;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.main-btn:hover {
+    transform: scale(1.05);
+    background-color: #555;
+}
+
+/* 게임 화면 컨테이너 (처음엔 숨김) */
+.game-screen {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* 유틸리티: 숨김 클래스 */
+.hidden {
+    display: none !important;
+}
+
+/* 기존 스타일 유지... */
+#quiz-header {
+    text-align: center;
+    margin-bottom: 15px;
+    padding: 10px;
+    background-color: #f8f9fa;
+    border: 1px solid #ddd;
+}
+
+.question-box {
+    flex: 1;
+    border: 2px solid #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 1.1rem;
+    font-weight: bold;
+    word-break: keep-all;
+}
+
+.answer-area {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-height: 150px;
+}
+
+.choice-btn {
+    padding: 15px;
+    background-color: white;
+    border: 2px solid #333;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.choice-btn:hover {
+    background-color: #f0f0f0;
+}
+
+.input-box {
+    width: 100%;
+    padding: 15px;
+    font-size: 1rem;
+    border: 2px solid #333;
+    margin-bottom: 10px;
+}
+
+.submit-btn {
+    padding: 15px;
+    background-color: #333;
+    color: white;
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+/* 피드백 모달 */
+.feedback-modal {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.95);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+}
+
+.feedback-content {
+    text-align: center;
+    width: 80%;
+}
+
+#feedback-title {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+#feedback-message {
+    margin-bottom: 20px;
+    color: #555;
+    font-weight: bold;
+}
+
+#next-btn {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+/* 페이드인 애니메이션 */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>고고학 기초 퀴즈</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="phone-container">
+        
+        <div id="start-screen" class="start-screen">
+            <h1 class="app-title">⛏️<br>고고학<br>기초 퀴즈</h1>
+            <p class="app-desc">고고학 지식을 테스트해보세요!</p>
+            <button id="start-btn" class="main-btn">시작하기</button>
+        </div>
+
+        <div id="game-screen" class="game-screen hidden">
+            <header id="quiz-header">
+                <span id="question-type-text">문제 유형</span>
+            </header>
+
+            <div class="question-box">
+                <p id="question-text">문제를 불러오는 중...</p>
+            </div>
+
+            <div id="answer-area" class="answer-area"></div>
+        </div>
+
+        <div id="feedback-modal" class="feedback-modal hidden">
+            <div class="feedback-content">
+                <h2 id="feedback-title">정답입니다!</h2>
+                <p id="feedback-message"></p>
+                <button id="next-btn" onclick="nextQuestion()">다음 문제</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
